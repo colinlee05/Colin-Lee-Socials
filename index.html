@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#0c0b09" />
 
   <title>Colin Lee | Socials</title>
 
@@ -20,145 +22,162 @@
           async src="//gc.zgo.at/count.js"></script>
 
   <link rel="icon" href="favicon.png" type="image/png" />
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <div class="particles"></div>
-
-  <div class="container">
-
-    <div class="initials">CL</div>
-
-    <h1>Colin Lee</h1>
-    
-    <div class="location-container">
-        <div class="status-dot"></div>
-        <span class="location-text">Baton Rouge, LA • <span id="local-time">--:-- AM</span></span>
-    </div>
-
-    <p class="bio">Student & Developer building cool things online.</p>
-
-    <div class="tech-stack">
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-        <span></span>
-    </div>
-
-    <div class="music-player" id="musicPlayer">
-        <div class="play-icon" id="playBtn">
-            <svg id="playIcon" viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
-            <svg id="pauseIcon" viewBox="0 0 24 24" width="24" height="24" style="display:none;"><path fill="currentColor" d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-        </div>
-        <div class="track-info">
-            <span class="track-name">Ribs</span>
-            <span class="artist-name">Lorde</span>
-        </div>
-        <div class="visualizer">
-            <span></span><span></span><span></span><span></span>
-        </div>
-        <audio id="audioTrack" src="ribs.mp3" loop></audio>
-    </div>
-
-    <div class="links">
-      <a class="link" href="https://colinlee.me" target="_blank" rel="noopener" style="--i: 1">
-        <img src="website.svg" alt="Website"> Website
-      </a>
-
-      <a class="link" href="https://instagram.com/colinlee.05" target="_blank" rel="noopener" style="--i: 2">
-        <img src="instagram.svg" alt="Instagram"> Instagram
-      </a>
-
-      <a class="link" href="https://www.threads.net/@colinlee.05" target="_blank" rel="noopener" style="--i: 3">
-        <img src="threads.svg" alt="Threads"> Threads
-      </a>
-
-      <a class="link" href="#" onclick="copyDiscord(event)" style="--i: 4">
-        <img src="discord.svg" alt="Discord"> Discord
-      </a>
-
-      <a class="link" href="https://youtube.com/@colinlee05" target="_blank" rel="noopener" style="--i: 5">
-        <img src="youtube.svg" alt="YouTube"> YouTube
-      </a>
-
-      <a class="link" href="https://tiktok.com/@colinlee.05" target="_blank" rel="noopener" style="--i: 6">
-        <img src="tiktok.svg" alt="TikTok"> TikTok
-      </a>
-
-      <a class="link" href="https://x.com/colinlee05" target="_blank" rel="noopener" style="--i: 7">
-        <img src="x.svg" alt="X"> X
-      </a>
-
-      <a class="link" href="https://github.com/colinlee05" target="_blank" rel="noopener" style="--i: 8">
-        <img src="github.svg" alt="GitHub"> GitHub
-      </a>
-
-      <a class="link" href="https://linkedin.com/in/colinlee05" target="_blank" rel="noopener" style="--i: 9">
-        <img src="linkedin.svg" alt="LinkedIn"> LinkedIn
-      </a>
-
-      <a class="link" href="https://www.snapchat.com/add/colinlee-05" target="_blank" rel="noopener" style="--i: 10">
-        <img src="snapchat.svg" alt="Snapchat"> Snapchat
-      </a>
-
-      <a class="link" href="https://facebook.com/colinlee.05" target="_blank" rel="noopener" style="--i: 11">
-        <img src="facebook.svg" alt="Facebook"> Facebook
-      </a>
-    </div>
-
-    <footer>
-        © <span id="year"></span> Colin Lee
-    </footer>
+  <div class="glow" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
   </div>
 
+  <main class="poster">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="mono" aria-hidden="true">CL</div>
+        <p class="where">
+          <span class="city"><span class="pulse" aria-hidden="true"></span>Baton Rouge, LA</span>
+          <time id="local-time">--:--</time>
+        </p>
+      </div>
+
+      <h1>
+        <span>Colin</span>
+        <span>Lee</span>
+      </h1>
+
+      <p class="bio">Student &amp; Developer building cool things online.</p>
+    </header>
+
+    <section class="panel">
+      <a class="repeat" href="https://open.spotify.com/track/4FyesJzVpA39hbYvcseO2d" target="_blank" rel="noopener noreferrer" aria-label="On repeat: Just Wanna Rock by Lil Uzi Vert">
+        <span class="kicker">
+          <span>On repeat</span>
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </span>
+        <span class="song">Just Wanna Rock</span>
+        <span class="byline">
+          <span>Lil Uzi Vert</span>
+          <span class="listen">Listen</span>
+        </span>
+      </a>
+
+      <nav class="links" aria-label="Social links">
+        <a class="link" href="https://colinlee.me" target="_blank" rel="noopener noreferrer" style="--i: 1">
+          <img src="website.svg" alt=""> Website <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://instagram.com/colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 2">
+          <img src="instagram.svg" alt=""> Instagram <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://www.threads.net/@colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 3">
+          <img src="threads.svg" alt=""> Threads <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <button type="button" class="link" id="discord" style="--i: 4">
+          <img src="discord.svg" alt="">
+          <span class="label">Discord</span>
+          <span class="hint" id="discord-hint" aria-live="polite">wtfzeon</span>
+        </button>
+
+        <a class="link" href="https://youtube.com/@colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 5">
+          <img src="youtube.svg" alt=""> YouTube <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://tiktok.com/@colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 6">
+          <img src="tiktok.svg" alt=""> TikTok <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://x.com/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 7">
+          <img src="x.svg" alt=""> X <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://github.com/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 8">
+          <img src="github.svg" alt=""> GitHub <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://linkedin.com/in/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 9">
+          <img src="linkedin.svg" alt=""> LinkedIn <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://www.snapchat.com/add/colinlee-05" target="_blank" rel="noopener noreferrer" style="--i: 10">
+          <img src="snapchat.svg" alt=""> Snapchat <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://facebook.com/colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 11">
+          <img src="facebook.svg" alt=""> Facebook <span class="go" aria-hidden="true"></span>
+        </a>
+      </nav>
+
+      <footer>
+        © <span id="year">2026</span> Colin Lee
+      </footer>
+    </section>
+  </main>
+
   <script>
-    // 1. Auto-update Year
-    document.getElementById('year').textContent = new Date().getFullYear();
+    (function () {
+      var year = document.getElementById("year");
+      if (year) year.textContent = String(new Date().getFullYear());
 
-    // 2. Live Time Update
-    function updateTime() {
-        const now = new Date();
-        const timeString = now.toLocaleTimeString('en-US', { 
-            hour: 'numeric', 
-            minute: '2-digit',
-            hour12: true 
-        });
-        document.getElementById('local-time').textContent = timeString;
-    }
-    setInterval(updateTime, 1000);
-    updateTime();
+      var clock = document.getElementById("local-time");
+      function tick() {
+        if (!clock) return;
+        var now = new Date();
+        var time = new Intl.DateTimeFormat("en-US", {
+          hour: "numeric",
+          minute: "2-digit",
+          hour12: true,
+          timeZone: "America/Chicago"
+        }).format(now);
+        clock.textContent = time + " CT";
+        clock.setAttribute("datetime", now.toISOString());
+      }
+      tick();
+      setInterval(tick, 1000);
 
-    // 3. Music Player Logic (Simplified - No Lyrics)
-    const player = document.getElementById('musicPlayer');
-    const audio = document.getElementById('audioTrack');
-    const playIcon = document.getElementById('playIcon');
-    const pauseIcon = document.getElementById('pauseIcon');
+      var discord = document.getElementById("discord");
+      var hint = document.getElementById("discord-hint");
+      var resetTimer = 0;
+      if (!discord || !hint) return;
 
-    let isPlaying = false;
+      function showCopied() {
+        discord.classList.add("is-copied");
+        hint.textContent = "Copied";
+        window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(function () {
+          discord.classList.remove("is-copied");
+          hint.textContent = "wtfzeon";
+        }, 1600);
+      }
 
-    player.addEventListener('click', () => {
-        if (isPlaying) {
-            audio.pause();
-            playIcon.style.display = 'block';
-            pauseIcon.style.display = 'none';
-            player.classList.remove('playing');
+      function fallbackCopy(name) {
+        var area = document.createElement("textarea");
+        area.value = name;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.left = "-9999px";
+        document.body.appendChild(area);
+        area.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+        area.remove();
+        if (ok) showCopied();
+      }
+
+      discord.addEventListener("click", function () {
+        var name = "wtfzeon";
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(name).then(showCopied).catch(function () {
+            fallbackCopy(name);
+          });
         } else {
-            audio.play();
-            playIcon.style.display = 'none';
-            pauseIcon.style.display = 'block';
-            player.classList.add('playing');
+          fallbackCopy(name);
         }
-        isPlaying = !isPlaying;
-    });
-
-    // 4. Discord Copy
-    function copyDiscord(e) {
-        e.preventDefault();
-        navigator.clipboard.writeText("wtfzeon");
-        alert("Discord username 'wtfzeon' copied to clipboard!");
-    }
+      });
+    })();
   </script>
 
 </body>

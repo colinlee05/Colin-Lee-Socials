@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Render preview-image.svg to preview-image.png (1200x630).
-# Requires rsvg-convert (librsvg2-bin) and the Inter font used by the site.
+# Requires rsvg-convert (librsvg2-bin) and Inter, which the SVG uses.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -11,10 +11,18 @@ if ! command -v rsvg-convert >/dev/null 2>&1; then
   exit 1
 fi
 
-if ! command -v fc-list >/dev/null 2>&1 || ! fc-list : family | grep -qx "Inter"; then
-  echo "error: the Inter font is not installed (site CSS uses Inter)." >&2
+if ! command -v fc-list >/dev/null 2>&1; then
+  echo "error: fc-list not found. Install fontconfig." >&2
   exit 1
 fi
+# pipefail would treat grep -q's early exit (SIGPIPE in fc-list) as failure
+# even when Inter is installed.
+set +o pipefail
+if ! fc-list : family | grep -qx "Inter"; then
+  echo "error: the Inter font is not installed (preview-image.svg uses Inter)." >&2
+  exit 1
+fi
+set -o pipefail
 
 rsvg-convert \
   --width 1200 \
