@@ -138,10 +138,8 @@
         <button type="button" class="link" id="discord" style="--i: 5" aria-label="Copy Discord username wtfzeon">
           <span class="ico" style="--icon: url('discord.svg')" aria-hidden="true"></span>
           <span class="label">Discord</span>
-          <span class="hint" id="discord-hint" aria-live="polite">
-            <span class="copy-mark" aria-hidden="true"></span>
-            <span id="discord-hint-text">Copy wtfzeon</span>
-          </span>
+          <span class="hint" id="discord-hint" aria-live="polite">Copy</span>
+          <span class="go" aria-hidden="true"></span>
         </button>
 
         <a class="link" href="https://youtube.com/@colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 6">
@@ -268,18 +266,17 @@
 
       var discord = document.getElementById("discord");
       var hint = document.getElementById("discord-hint");
-      var hintText = document.getElementById("discord-hint-text");
       var resetTimer = 0;
-      if (!discord || !hint || !hintText) return;
+      if (!discord || !hint) return;
 
       function showCopied() {
         discord.classList.add("is-copied");
-        hintText.textContent = "Copied";
+        hint.textContent = "Copied";
         discord.setAttribute("aria-label", "Copied Discord username wtfzeon");
         window.clearTimeout(resetTimer);
         resetTimer = window.setTimeout(function () {
           discord.classList.remove("is-copied");
-          hintText.textContent = "Copy wtfzeon";
+          hint.textContent = "Copy";
           discord.setAttribute("aria-label", "Copy Discord username wtfzeon");
         }, 1600);
       }
