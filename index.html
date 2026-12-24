@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#16141c" />
+  <meta name="description" content="Colin Lee is a student and developer in Baton Rouge. Find his socials, projects, and a way to get in touch." />
 
   <title>Colin Lee | Socials</title>
 
@@ -16,6 +17,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:description" content="Colin Lee is a student and developer in Baton Rouge. Find his socials, projects, and a way to get in touch." />
   <meta name="twitter:image" content="https://socials.colinlee.me/preview-image.png" />
 
   <script data-goatcounter="https://colinlee.goatcounter.com/count"
@@ -42,6 +44,7 @@
       }
       if (!pick) pick = songs[Math.floor(Math.random() * songs.length)];
       document.documentElement.setAttribute("data-theme", pick.theme);
+      window.__songs = songs;
       window.__song = pick;
     })();
   </script>
@@ -68,26 +71,36 @@
         </p>
       </div>
 
-      <h1>
-        <span>Colin</span>
-        <span>Lee</span>
-      </h1>
-
-      <p class="bio"><strong>Student &amp; Developer</strong> building cool things online.</p>
+      <div class="hero-copy">
+        <h1>
+          <span>Colin</span>
+          <span>Lee</span>
+        </h1>
+        <p class="bio"><strong>Student &amp; Developer</strong> building cool things online.</p>
+      </div>
     </header>
 
     <section class="panel">
-      <a class="repeat" id="repeat" href="https://open.spotify.com/track/3a36nM6fPVA8K1vqq6d03o" target="_blank" rel="noopener noreferrer" aria-label="On repeat: x2 by Lil Uzi Vert">
-        <span class="kicker">
-          <span>On repeat</span>
-          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-        </span>
-        <span class="song" id="song-title">x2</span>
-        <span class="byline">
-          <span id="song-artist">Lil Uzi Vert</span>
-          <span class="listen">Listen</span>
-        </span>
-      </a>
+      <div class="repeat-wrap">
+        <a class="repeat" id="repeat" href="https://open.spotify.com/track/3a36nM6fPVA8K1vqq6d03o" target="_blank" rel="noopener noreferrer" aria-label="On repeat: x2 by Lil Uzi Vert">
+          <span class="kicker">
+            <span>On repeat</span>
+            <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          </span>
+          <span class="song" id="song-title">x2</span>
+          <span class="byline">
+            <span id="song-artist">Lil Uzi Vert</span>
+            <span class="listen">Listen</span>
+          </span>
+        </a>
+        <button type="button" class="shuffle" id="shuffle" aria-label="Shuffle to another song" title="Another song">
+          <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            <path fill="currentColor" fill-rule="evenodd" d="M0 3.5A.5.5 0 0 1 .5 3H1c2.202 0 3.827 1.24 4.874 2.418.49.552.865 1.102 1.126 1.532.26-.43.636-.98 1.126-1.532C9.173 4.24 10.798 3 13 3v1c-1.798 0-3.173 1.01-4.126 2.082A9.6 9.6 0 0 0 7.556 8a9.6 9.6 0 0 0 1.318 1.918C9.827 10.99 11.202 12 13 12v1c-2.202 0-3.827-1.24-4.874-2.418A10.6 10.6 0 0 1 7 9.05c-.26.43-.636.98-1.126 1.532C4.827 11.76 3.202 13 1 13H.5a.5.5 0 0 1 0-1H1c1.798 0 3.173-1.01 4.126-2.082A9.6 9.6 0 0 0 6.444 8a9.6 9.6 0 0 0-1.318-1.918C4.173 5.01 2.798 4 1 4H.5a.5.5 0 0 1-.5-.5"/>
+            <path fill="currentColor" d="M13 5.466V1.534a.25.25 0 0 1 .41-.192l2.36 1.966c.12.1.12.284 0 .384l-2.36 1.966a.25.25 0 0 1-.41-.192m0 9v-3.932a.25.25 0 0 1 .41-.192l2.36 1.966c.12.1.12.284 0 .384l-2.36 1.966a.25.25 0 0 1-.41-.192"/>
+          </svg>
+        </button>
+      </div>
+      <p class="sr-only" id="song-live" aria-live="polite"></p>
       <script>
         (function () {
           var s = window.__song;
@@ -107,57 +120,81 @@
           Website <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://instagram.com/colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 2">
+        <a class="link" href="https://colinlee.me/#contact" target="_blank" rel="noopener noreferrer" style="--i: 2">
+          <span class="ico" style="--icon: url('contact.svg')" aria-hidden="true"></span>
+          Contact <span class="go" aria-hidden="true"></span>
+        </a>
+
+        <a class="link" href="https://instagram.com/colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 3">
           <span class="ico" style="--icon: url('instagram.svg')" aria-hidden="true"></span>
           Instagram <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://www.threads.net/@colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 3">
+        <a class="link" href="https://www.threads.net/@colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 4">
           <span class="ico" style="--icon: url('threads.svg')" aria-hidden="true"></span>
           Threads <span class="go" aria-hidden="true"></span>
         </a>
 
-        <button type="button" class="link" id="discord" style="--i: 4">
+        <button type="button" class="link" id="discord" style="--i: 5" aria-label="Copy Discord username wtfzeon">
           <span class="ico" style="--icon: url('discord.svg')" aria-hidden="true"></span>
           <span class="label">Discord</span>
-          <span class="hint" id="discord-hint" aria-live="polite">wtfzeon</span>
+          <span class="hint" id="discord-hint" aria-live="polite">
+            <span class="copy-mark" aria-hidden="true"></span>
+            <span id="discord-hint-text">Copy wtfzeon</span>
+          </span>
         </button>
 
-        <a class="link" href="https://youtube.com/@colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 5">
+        <a class="link" href="https://youtube.com/@colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 6">
           <span class="ico" style="--icon: url('youtube.svg')" aria-hidden="true"></span>
           YouTube <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://tiktok.com/@colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 6">
+        <a class="link" href="https://tiktok.com/@colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 7">
           <span class="ico" style="--icon: url('tiktok.svg')" aria-hidden="true"></span>
           TikTok <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://x.com/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 7">
+        <a class="link" href="https://x.com/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 8">
           <span class="ico" style="--icon: url('x.svg')" aria-hidden="true"></span>
           X <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://github.com/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 8">
+        <a class="link" href="https://github.com/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 9">
           <span class="ico" style="--icon: url('github.svg')" aria-hidden="true"></span>
           GitHub <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://linkedin.com/in/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 9">
+        <a class="link" href="https://linkedin.com/in/colinlee05" target="_blank" rel="noopener noreferrer" style="--i: 10">
           <span class="ico" style="--icon: url('linkedin.svg')" aria-hidden="true"></span>
           LinkedIn <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://www.snapchat.com/add/colinlee-05" target="_blank" rel="noopener noreferrer" style="--i: 10">
+        <a class="link" href="https://www.snapchat.com/add/colinlee-05" target="_blank" rel="noopener noreferrer" style="--i: 11">
           <span class="ico" style="--icon: url('snapchat.svg')" aria-hidden="true"></span>
           Snapchat <span class="go" aria-hidden="true"></span>
         </a>
 
-        <a class="link" href="https://facebook.com/colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 11">
+        <a class="link" href="https://facebook.com/colinlee.05" target="_blank" rel="noopener noreferrer" style="--i: 12">
           <span class="ico" style="--icon: url('facebook.svg')" aria-hidden="true"></span>
           Facebook <span class="go" aria-hidden="true"></span>
         </a>
       </nav>
+
+      <section class="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <a class="link project" href="https://vexel.wtf" target="_blank" rel="noopener noreferrer" style="--i: 13">
+          <span class="ico" style="--icon: url('vexel.svg')" aria-hidden="true"></span>
+          <span class="label">Vexel</span>
+          <span class="note">Websites</span>
+          <span class="go" aria-hidden="true"></span>
+        </a>
+        <a class="link project" href="https://subleaux.com" target="_blank" rel="noopener noreferrer" style="--i: 14">
+          <span class="ico" style="--icon: url('subleaux.svg')" aria-hidden="true"></span>
+          <span class="label">Subleaux</span>
+          <span class="note">Lease takeovers</span>
+          <span class="go" aria-hidden="true"></span>
+        </a>
+      </section>
 
       <footer>
         © <span id="year">2026</span> Colin Lee
@@ -186,18 +223,64 @@
       tick();
       setInterval(tick, 1000);
 
+      var songs = window.__songs || [];
+      var current = window.__song;
+      var repeat = document.getElementById("repeat");
+      var shuffle = document.getElementById("shuffle");
+      var live = document.getElementById("song-live");
+      var titleEl = document.getElementById("song-title");
+      var artistEl = document.getElementById("song-artist");
+
+      function applySong(song, announce) {
+        if (!song || !repeat) return;
+        current = song;
+        window.__song = song;
+        document.documentElement.setAttribute("data-theme", song.theme);
+        repeat.href = song.href;
+        repeat.setAttribute("aria-label", "On repeat: " + song.title + " by " + song.artist);
+        if (titleEl) titleEl.textContent = song.title;
+        if (artistEl) artistEl.textContent = song.artist;
+        if (song.title.length > 24) repeat.setAttribute("data-long", "1");
+        else repeat.removeAttribute("data-long");
+        try {
+          var url = new URL(location.href);
+          url.searchParams.set("song", song.theme);
+          history.replaceState(null, "", url.pathname + url.search + url.hash);
+        } catch (e) {}
+        if (announce && live) live.textContent = "Now showing " + song.title + " by " + song.artist;
+      }
+
+      if (shuffle && songs.length) {
+        shuffle.addEventListener("click", function (event) {
+          event.preventDefault();
+          event.stopPropagation();
+          var index = 0;
+          for (var i = 0; i < songs.length; i++) {
+            if (current && songs[i].theme === current.theme) index = i;
+          }
+          applySong(songs[(index + 1) % songs.length], true);
+        });
+      }
+
+      requestAnimationFrame(function () {
+        document.documentElement.classList.add("theme-ready");
+      });
+
       var discord = document.getElementById("discord");
       var hint = document.getElementById("discord-hint");
+      var hintText = document.getElementById("discord-hint-text");
       var resetTimer = 0;
-      if (!discord || !hint) return;
+      if (!discord || !hint || !hintText) return;
 
       function showCopied() {
         discord.classList.add("is-copied");
-        hint.textContent = "Copied";
+        hintText.textContent = "Copied";
+        discord.setAttribute("aria-label", "Copied Discord username wtfzeon");
         window.clearTimeout(resetTimer);
         resetTimer = window.setTimeout(function () {
           discord.classList.remove("is-copied");
-          hint.textContent = "wtfzeon";
+          hintText.textContent = "Copy wtfzeon";
+          discord.setAttribute("aria-label", "Copy Discord username wtfzeon");
         }, 1600);
       }
 
